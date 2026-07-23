@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Phone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      /* BACKGROUND IMAGE HATA KAR BLUE COLOR LAGA DIYA */
+      background: #0033cc; 
+      background-size:cover;
+    }
+
+    .overlay{
+      background:rgba(0,0,0,0.50); /* تھوڑا ہلکا کر دیا تاکہ blue نظر آئے */
+      width:100%;
+      min-height: 100vh;
+    }
+
+    header{
+      padding:30px;
+      text-align:center;
+      color:white;
+      font-size:55px;
+      font-weight:bold;
+      display: flex; /* LOGO + TEXT CENTER KARNE KE LIYE */
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    header img{
+      width:50px;
+      vertical-align:middle;
+    }
+
+    .phone{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:50px;
+      border-bottom:1px solid rgba(255,255,255,0.2);
+      flex-wrap:wrap;
+    }
+
+    .left{
+      width:50%;
+      color:white;
+    }
+
+    .left h1{
+      font-size:45px;
+      margin-bottom:20px;
+      color: #87CEEB; /* Heading ko halka blue kar diya */
+    }
+
+    .left p{
+      font-size:18px;
+      line-height:35px;
+    }
+
+    .right{
+      width:40%;
+      text-align:center;
+    }
+
+    .right img{
+      width:350px;
+      max-width:100%;
+      border-radius:20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* تصویر کو نمایاں کیا */
+    }
+
+    button{
+      padding:15px 35px;
+      background:#0071e3;
+      color:white;
+      border:none;
+      border-radius:10px;
+      font-size:18px;
+      cursor:pointer;
+      margin-top:20px;
+      font-weight: bold;
+    }
+
+    button:hover{
+      background:#005bb5;
+    }
+
+    .contact{
+      padding:60px 20px;
+      text-align:center;
+      color:white;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .contact h1{
+      font-size:50px;
+      margin-bottom:25px;
+    }
+
+    .contact p{
+      font-size:22px;
+      line-height:40px;
+    }
+
+    .whatsapp{
+      display:inline-block;
+      margin-top:25px;
+      padding:16px 32px;
+      background:#25D366;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:22px;
+      font-weight:bold;
+    }
+    .whatsapp:hover{
+      background: #1ebe5a;
+    }
+
+    @media(max-width:900px){
+      .phone{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+
+      .left,.right{
+        width:100%;
+      }
+
+      .left{
+        margin-top:30px;
+      }
+
+      .left h1{
+        font-size:38px;
+      }
+
+      header{
+        font-size:42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <header>
+    <!--  SYMBOL HATA KAR APPLE LOGO LAGA DIYA -->
+    <img src="https://i.ibb.co/fd3fXXf0/apple-logo.png" alt="Apple Logo">
+    Apple Phone
+  </header>
+
+  <!-- iPhone 17 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 17</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 48MP + 12MP Ultra Wide<br>
+        ✔ Storage : 256GB<br>
+        ✔ Display : 6.7-inch Super Retina XDR<br>
+        ✔ Processor : A19 Bionic<br>
+        ✔ Face ID Security<br>
+        ✔ Fast Charging Support<br>
+        ✔ Price in Pakistan : Rs. 599,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/wF1fxf5f/iphone17.jpg" alt="iPhone 17">
+    </div>
+  </div>
+
+  <!-- iPhone 16 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 16</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 48MP Dual Camera<br>
+        ✔ Storage : 256GB<br>
+        ✔ Display : OLED Display<br>
+        ✔ Processor : A18 Bionic<br>
+        ✔ Face ID Security<br>
+        ✔ Fast Charging Support<br>
+        ✔ Price in Pakistan : Rs. 499,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/yz9yHC5/iphone16.jpg" alt="iPhone 16">
+    </div>
+  </div>
+
+  <!-- iPhone 15 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 15</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 48MP Main Camera<br>
+        ✔ Storage : 128GB<br>
+        ✔ Display : 6.1-inch OLED<br>
+        ✔ Processor : A16 Bionic<br>
+        ✔ Dynamic Island<br>
+        ✔ USB-C Charging<br>
+        ✔ Price in Pakistan : Rs. 384,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/dv5cBGd/iphone15.jpg" alt="iPhone 15">
+    </div>
+  </div>
+
+  <!-- iPhone 14 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 14</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 12MP Dual Camera<br>
+        ✔ Storage : 128GB<br>
+        ✔ Display : Super Retina XDR<br>
+        ✔ Processor : A15 Bionic<br>
+        ✔ Crash Detection Feature<br>
+        ✔ 5G Support<br>
+        ✔ Price in Pakistan : Rs. 319,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/8LJ4pnb8/iphone14.jpg" alt="iPhone 14">
+    </div>
+  </div>
+
+  <!-- iPhone 13 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 13</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 12MP Dual Camera<br>
+        ✔ Storage : 128GB<br>
+        ✔ Display : OLED Display<br>
+        ✔ Processor : A15 Bionic<br>
+        ✔ Cinematic Mode Video<br>
+        ✔ Water Resistant<br>
+        ✔ Price in Pakistan : Rs. 254,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/s98DYbfT/iphone13.jpg" alt="iPhone 13">
+    </div>
+  </div>
+
+  <!-- iPhone 12 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 12</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 12MP Dual Camera<br>
+        ✔ Storage : 128GB<br>
+        ✔ Display : OLED Display<br>
+        ✔ Processor : A14 Bionic<br>
+        ✔ MagSafe Support<br>
+        ✔ 5G Connectivity<br>
+        ✔ Price in Pakistan : Rs. 189,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/JWtjBy8S/iphone12.jpg" alt="iPhone 12">
+    </div>
+  </div>
+
+  <!-- iPhone 11 -->
+  <div class="phone">
+    <div class="left">
+      <h1>iPhone 11</h1>
+      <p>
+        ✔ Battery Health : 100%<br>
+        ✔ Camera : 12MP Dual Camera<br>
+        ✔ Storage : 128GB<br>
+        ✔ Display : 6.1-inch Liquid Retina HD<br>
+        ✔ Processor : A13 Bionic<br>
+        ✔ Night Mode Camera<br>
+        ✔ Fast Performance<br>
+        ✔ Price in Pakistan : Rs. 149,999
+      </p>
+      <button>Buy Now</button>
+    </div>
+    <div class="right">
+      <img src="https://i.ibb.co/XZB88FKY/iphone11.jpg" alt="iPhone 11">
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact">
+    <h1>Contact Us</h1>
+    <p>
+      <b>Name:</b> Eman Ghazal <br>
+      <b>Phone:</b> 03717527161 <br>
+      <b>Email:</b> emanghazal736@gmail.com <br>
+      <b>Address:</b> Gulberg Green Islamabad
+    </p>
+
+    <a class="whatsapp" href="https://wa.me/923717527161" target="_blank">
+      Buy on WhatsApp
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
